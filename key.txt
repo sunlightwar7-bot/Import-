@@ -1,8 +1,9 @@
 # Key pakai username
-BLR-BM27-EGJG-FKTB-7PTC|9245002770|perm # | Permanen
+BLR-BM27-EGJG-FKTB-7PTC|12836382736|perm # | Permanen
 
 # Key pakai UserId (aman kalau pembeli ganti username)
 BLR-K4TN-7XQD-M2VA-9HWE|1750747957|perm # Vellord | Permanen
+BLR-BM27-EGJG-FKTB-7PTC|9245002770|perm # | Permanen
 
 # Satu key untuk dua akun
 BLR-P8CF-3RZL-6YUB-D5GN|Budi123,andi_9923|1795592000
